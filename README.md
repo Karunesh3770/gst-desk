@@ -4,6 +4,8 @@ A single-page dashboard for GST accountants to reconcile sales and purchase regi
 
 **Live:** https://gst-desk-woad.vercel.app
 
+**Docs:** [PRODUCT.md](PRODUCT.md) (product document: problem, users, goals, scope, risks, roadmap and the original prompts) · [PROMPT.md](PROMPT.md) (requirements and the prompts the dashboard sends to Claude)
+
 ## Sections
 
 1. **Overview**: invoice counts, GST summary, filing status, open exceptions, biggest GST gaps
